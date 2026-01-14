@@ -20,4 +20,5 @@ body{
 .nav-item:hover{
   background-color: antiquewhite;
   border-radius: 10px;
+  cursor: pointer;
 }

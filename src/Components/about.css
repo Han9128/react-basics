@@ -1,0 +1,10 @@
+
+.about{
+    font-size: 1.2 rem;
+    font-style: italic;
+    width: 30vw;
+    background-color: bisque;
+    text-align: center;
+    margin: 25vh auto;
+    padding: 1rem;
+}

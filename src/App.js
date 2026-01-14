@@ -1,9 +1,11 @@
 import './App.css';
 import Navbar from './Components/Navbar';
+
+const isLoggedIn = true;
 function App() {
   return (
     <div>
-    <Navbar />
+    <Navbar isLoggedIn = {isLoggedIn}/>
     <h1>Hello from React</h1>
     </div>
   );

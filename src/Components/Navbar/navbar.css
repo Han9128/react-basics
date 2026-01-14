@@ -1,0 +1,23 @@
+body{
+  background-color: aquamarine;
+}
+
+.navbar{
+  display: flex;
+  flex-direction: row;
+  margin: 1rem auto;
+  width: 30vw;
+  justify-content: space-around;
+}
+
+.nav-item{
+  font-size: 1.5rem;
+  color: hotpink;
+  list-style: none;
+  padding: 0.5rem;
+}
+
+.nav-item:hover{
+  background-color: antiquewhite;
+  border-radius: 10px;
+}
